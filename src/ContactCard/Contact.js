@@ -51,3 +51,63 @@ const styles = {
 };
 
 export default ContentCard;
+
+
+
+
+
+
+// import React, { useState } from "react";
+//       import './Dashboard.css'
+
+// const Dashboard = () => {
+//   const [progress] = useState(655); // no need to use setProgress here
+
+//   return (
+//     <div className="p-6">
+//       <h1 className="text-lg font-bold mb-4">
+//         Hi Aishwarya 👋 Your progress so far
+//       </h1>
+
+//       {/* Progress Section */}
+//       <div className="bg-white shadow-md rounded-lg p-6 mb-6">
+//         <div className="flex justify-between items-center">
+//           <p className="text-gray-600">
+//             You have unlocked interest in Full Stack Web Development.
+//           </p>
+//           <span className="bg-green-100 text-green-700 px-3 py-1 rounded-lg">
+//             {progress}/1200 Points
+//           </span>
+//         </div>
+
+//         {/* Timeline */}
+//         <div className="mt-6 relative">
+//           <div className="h-2 bg-gray-200 rounded-lg">
+//             <div
+//               className="h-2 bg-green-500 rounded-lg"
+//               style={{ width:'${(progress / 1200)* 100}%'}}>
+//             </div>
+//           </div>
+//           <div className="flex justify-between text-sm mt-2 text-gray-500">
+//             <span>Start</span>
+//             <span>Dec 24, 2025</span>
+//           </div>
+//         </div>
+//       </div>
+
+//       {/* Cards Section */}
+//       <div className="grid grid-cols-2 gap-6">
+//         <div className="bg-white p-4 rounded-lg shadow-md">
+//           <h3 className="font-semibold">Campus Drive - Arch</h3>
+//           <p className="text-sm text-gray-600">Coming soon</p>
+//         </div>
+//         <div className="bg-white p-4 rounded-lg shadow-md">
+//           <h3 className="font-semibold">Corporate Captain</h3>
+//           <p className="text-sm text-gray-600">Register now</p>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// };
+
+// export default Dashboard;

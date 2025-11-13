@@ -1,36 +1,110 @@
+import React from "react";
+import Header from "./ChildrensDayProject/Header";
+import Hero from "./ChildrensDayProject/Hero";
+import Activities from "./ChildrensDayProject/Activities";
+import Gallery from "./ChildrensDayProject/Gallery";
+import RSVPForm from "./ChildrensDayProject/RSVPForm.jsx";
+import Footer from "./ChildrensDayProject/Footer";
+import "./App.css";
 
-import React, { useState } from "react";
-
-import Sidebar from "./Components/Sidebar";
-import Navbar from "./Components/Navbar";
-import Dashboard from "./Components/Dashboard";
-import "./index.css";
-import MyTasks from "./Components/MyTask";
-import Projects from "./Components/Projects";
-import Messages from "./Components/Message";
-
-function App() {
-  const [activePage, setActivePage] = useState("Dashboard");
-
+export default function App() {
   return (
-    <div className="app-container">
-      <Sidebar setActivePage={setActivePage} />
-      <div className="main-content">
-        <Navbar />
-        <div className="page-content">
-        {activePage === "Dashboard" && <Dashboard />}
-        {/* You can add more pages like: */}
-        {activePage === "My Tasks" && <MyTasks />} 
-        {activePage === "Projects" && <Projects />} 
-        {activePage === "Messages" && <Messages/>} 
-      
-      </div>
-    </div>
+    <div>
+      <Header />
+      <Hero />
+      <Activities />
+      <Gallery />
+      <RSVPForm />
+      <Footer />
     </div>
   );
 }
 
-export default App;
+
+// import React, { useState, useEffect } from "react";
+// import "./App.css";
+// import SearchBar from "./RecipeFinder/SearchBar";
+// import RecipeCard from "./RecipeFinder/RecipeCard";
+// const searchApi = "https://www.themealdb.com/api/json/v1/1/search.php?s=";
+
+// function App() {
+//   const [isLoading, setIsLoading] = useState(false);
+//   const [query, setQuery] = useState("");
+//   const [recipes, setRecipes] = useState([]);
+  
+//   // search for the recipe
+//   const searchRecipes = async () => {
+//     setIsLoading(true);
+//     const url = searchApi + query
+//     const res = await fetch(url);
+//     const data = await res.json();
+//     setRecipes(data.meals);
+//     setIsLoading(false);
+//   };
+
+//   useEffect(() => {
+//     searchRecipes()
+//   }, []);
+
+//   const handleSubmit = (event) => {
+//     event.preventDefault();
+//     searchRecipes();
+//   }
+
+//   return (
+//     <div className="container">
+//       <h2>FOOD RECIPES</h2>
+//       <SearchBar
+//         isLoading={isLoading}
+//         query={query}
+//         setQuery={setQuery}
+//         handleSubmit={handleSubmit}
+//       />
+//       <div className="recipes">
+        
+//         {recipes ? recipes.map(recipe => (
+//           <RecipeCard
+//              key={recipe.recipes}
+//              recipe={recipe}
+//           />
+//         )) : "No Results."}
+//       </div>
+//     </div>
+//   );
+// }
+// export default App;
+// import React, { useState } from "react";
+
+// import Sidebar from "./Components/Sidebar";
+// import Navbar from "./Components/Navbar";
+// import Dashboard from "./Components/Dashboard";
+// import "./index.css";
+// import MyTasks from "./Components/MyTask";
+// import Projects from "./Components/Projects";
+// import Messages from "./Components/Message";
+
+// function App() {
+//   const [activePage, setActivePage] = useState("Dashboard");
+
+//   return (
+//     <div className="app-container">
+//       <Sidebar setActivePage={setActivePage} />
+//       <div className="main-content">
+//         <Navbar />
+//         <div className="page-content">
+//         {activePage === "Dashboard" && <Dashboard />}
+//         {/* You can add more pages like: */}
+//         {activePage === "My Tasks" && <MyTasks />} 
+//         {activePage === "Projects" && <Projects />} 
+//         {activePage === "Messages" && <Messages/>} 
+      
+//       </div>
+//     </div>
+//     </div>
+//   );
+// }
+
+// export default App;
 // function App() {
 //   return (
 //     <div className="flex h-screen bg-gray-100">

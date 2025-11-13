@@ -10,6 +10,7 @@
 
 # production
 /build
+.helpers.js
 
 # misc
 .DS_Store
